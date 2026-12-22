@@ -13,7 +13,7 @@
     "accessibility",
     "navigation"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "vscode": "^1.85.0"
   },
